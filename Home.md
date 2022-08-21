@@ -1,13 +1,13 @@
 ## Types of Machine Learning
-There are three kinds of [machine learning algorithms] :
+There are three kinds of machine learning algorithms :
 
-a. [Supervised learning] 
+a. Supervised learning
 
-b. [Unsupervised learning] 
+b. Unsupervised learning
 
-c. [Reinforcement learning] 
+c. Reinforcement learning
 
-### [Supervised learning] 
+### **Supervised learning**
 It is a common principle that all supervised machine learning algorithms are for predictive modeling.
 Machine learning algorithms are described as learning a target function (f) that best maps input variables (X) to an output variable (Y): Y = f(X)
 
