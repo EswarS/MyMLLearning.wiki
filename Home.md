@@ -24,3 +24,5 @@ For example: y = B0 + B1 * x
 ![image](https://user-images.githubusercontent.com/5734835/185781730-183a3300-14d5-495d-8880-df0af42350cc.png)
 
 We will predict y given the input x and the goal of the linear regression learning algorithm is to find the values for the coefficients B0 and B1.
+
+Different techniques can be used to learn the linear regression model from data, such as a linear algebra solution for ordinary least squares and gradient descent optimization.
